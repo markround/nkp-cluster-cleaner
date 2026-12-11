@@ -229,6 +229,9 @@ docker run --rm \
 ## Manual Installation / Development
 
 ```bash
-pip install -r requirements.txt
+# Runtime only
 pip install -e .
+
+# With test, lint and audit tooling (requirements-dev.txt)
+pip install -e ".[dev]"
 ```
