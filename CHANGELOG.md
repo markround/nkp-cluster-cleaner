@@ -1,4 +1,11 @@
 # Changelog
+
+## 1.2.0
+- Updated PIP dependencies and add a audit workflow to the CI pipeline
+
+## 1.1.0
+- Unreleased internal version
+
 ## 1.0.1
 - Fix for wrongly categorised deletion reasons when analysing pre-1.0.0 metrics in Redis.
 
